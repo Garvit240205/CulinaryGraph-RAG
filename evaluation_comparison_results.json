@@ -1,0 +1,660 @@
+[
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_001",
+    "question": "What are the top 5 recipes with the highest protein content?",
+    "judge_score": 1,
+    "time_taken_s": 16.222604513168335
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_002",
+    "question": "List the top 10 recipes lowest in calories.",
+    "judge_score": 1,
+    "time_taken_s": 17.54908800125122
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_003",
+    "question": "Show me the top 3 recipes with the most fat.",
+    "judge_score": 1,
+    "time_taken_s": 14.86779499053955
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_004",
+    "question": "What are the 5 recipes with the least amount of carbohydrates?",
+    "judge_score": 1,
+    "time_taken_s": 14.605215549468994
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_005",
+    "question": "Find 5 vegetarian recipes with fewer than 400 calories.",
+    "judge_score": 1,
+    "time_taken_s": 15.125171184539795
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_006",
+    "question": "List 3 vegan recipes that have more than 20g of protein.",
+    "judge_score": 0,
+    "time_taken_s": 15.997551202774048
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_007",
+    "question": "Show me high-protein non-vegetarian recipes.",
+    "judge_score": 1,
+    "time_taken_s": 16.158793687820435
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_008",
+    "question": "Find low-carb vegetarian recipes.",
+    "judge_score": 1,
+    "time_taken_s": 16.68830919265747
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_009",
+    "question": "What are some high-fat vegan recipes?",
+    "judge_score": 1,
+    "time_taken_s": 15.627097368240356
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_010",
+    "question": "Find me a low-calorie recipe with more than 30g of protein.",
+    "judge_score": 1,
+    "time_taken_s": 20.733062028884888
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_011",
+    "question": "List high-protein vegan recipes under 500 calories.",
+    "judge_score": 1,
+    "time_taken_s": 24.899478435516357
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_012",
+    "question": "Show me the top 5 low-fat, high-carb vegetarian recipes.",
+    "judge_score": 1,
+    "time_taken_s": 39.939420223236084
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_013",
+    "question": "What are the 3 lowest protein recipes?",
+    "judge_score": 1,
+    "time_taken_s": 14.95877718925476
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_014",
+    "question": "Find recipes with fat content greater than 50g.",
+    "judge_score": 1,
+    "time_taken_s": 7.523397922515869
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_001",
+    "question": "What are the ingredients for 'Classic Cheesecake'?",
+    "judge_score": 1,
+    "time_taken_s": 13.763175010681152
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_002",
+    "question": "Give me the instructions for making 'Belgian Waffles'.",
+    "judge_score": 1,
+    "time_taken_s": 14.189882040023804
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_003",
+    "question": "What is the nutritional information for 'Spaghetti Carbonara'?",
+    "judge_score": 1,
+    "time_taken_s": 14.601193904876709
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_004",
+    "question": "Tell me everything about the 'Chicken Tikka Masala' recipe.",
+    "judge_score": 1,
+    "time_taken_s": 17.027088165283203
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_005",
+    "question": "I need a recipe for a healthy breakfast smoothie.",
+    "judge_score": 1,
+    "time_taken_s": 23.629718542099
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_006",
+    "question": "Show me a spicy Indian curry recipe.",
+    "judge_score": 1,
+    "time_taken_s": 15.236244916915894
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_007",
+    "question": "Looking for a quick and easy pasta dish for a weeknight.",
+    "judge_score": 0,
+    "time_taken_s": 16.246002197265625
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_008",
+    "question": "Find me a comforting soup recipe.",
+    "judge_score": 1,
+    "time_taken_s": 14.6346435546875
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_009",
+    "question": "Any ideas for a summer salad?",
+    "judge_score": 1,
+    "time_taken_s": 16.481691122055054
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_010",
+    "question": "What's a good recipe that uses chicken breast?",
+    "judge_score": 1,
+    "time_taken_s": 16.518191814422607
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_011",
+    "question": "Italian pasta recipe from the Tuscany region.",
+    "judge_score": 1,
+    "time_taken_s": 19.740002155303955
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_012",
+    "question": "How to make Pad Thai?",
+    "judge_score": 1,
+    "time_taken_s": 14.28458833694458
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_013",
+    "question": "I want to bake some chocolate chip cookies.",
+    "judge_score": 1,
+    "time_taken_s": 19.198272466659546
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_014",
+    "question": "Recipe for guacamole.",
+    "judge_score": 1,
+    "time_taken_s": 13.628469228744507
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_015",
+    "question": "How do you prepare salmon fillets?",
+    "judge_score": 1,
+    "time_taken_s": 6.56303596496582
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_016",
+    "question": "Show me the instructions and ingredients for 'Beef Wellington'.",
+    "judge_score": 0,
+    "time_taken_s": 14.614864349365234
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_017",
+    "question": "Give me the nutritional info and ingredients for 'Caesar Salad'.",
+    "judge_score": 1,
+    "time_taken_s": 14.989816427230835
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_018",
+    "question": "I need the instructions and nutritional info for a lasagna recipe.",
+    "judge_score": 1,
+    "time_taken_s": 15.115731239318848
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_001",
+    "question": "What can I use instead of paneer for a vegan dish?",
+    "judge_score": 1,
+    "time_taken_s": 30.319830894470215
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_002",
+    "question": "Suggest a low-fat substitute for butter.",
+    "judge_score": 0,
+    "time_taken_s": 26.87082052230835
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_003",
+    "question": "What's a good replacement for eggs in baking?",
+    "judge_score": 1,
+    "time_taken_s": 19.87331485748291
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_004",
+    "question": "I'm out of all-purpose flour, what can I use instead?",
+    "judge_score": 1,
+    "time_taken_s": 15.213154315948486
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_005",
+    "question": "Vegan alternative for milk?",
+    "judge_score": 1,
+    "time_taken_s": 22.134729385375977
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_006",
+    "question": "What can I substitute for soy sauce?",
+    "judge_score": 0,
+    "time_taken_s": 25.33329486846924
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_007",
+    "question": "Replacement for beef broth in a vegetarian recipe?",
+    "judge_score": 0,
+    "time_taken_s": 17.501198291778564
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_008",
+    "question": "Can I use something other than breadcrumbs for coating?",
+    "judge_score": 0,
+    "time_taken_s": 16.474130153656006
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_009",
+    "question": "Healthy substitute for sugar.",
+    "judge_score": 0,
+    "time_taken_s": 19.796813249588013
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_010",
+    "question": "What can I use if I don't have buttermilk?",
+    "judge_score": 1,
+    "time_taken_s": 14.955302715301514
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "edge_case_001",
+    "question": "a recipe that is both low-fat and high-fat",
+    "judge_score": 1,
+    "time_taken_s": 8.645472288131714
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "edge_case_002",
+    "question": "what can i make with moon dust and unicorn tears?",
+    "judge_score": 1,
+    "time_taken_s": 9.521152973175049
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "edge_case_003",
+    "question": "Show me vegan recipes that contain chicken.",
+    "judge_score": 1,
+    "time_taken_s": 15.99558162689209
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "edge_case_004",
+    "question": "instrctuions for cheezecake",
+    "judge_score": 0,
+    "time_taken_s": 13.980883836746216
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "edge_case_005",
+    "question": "something tasty",
+    "judge_score": 1,
+    "time_taken_s": 8.028929948806763
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "edge_case_006",
+    "question": "gibberish askjdfhaksjdfh",
+    "judge_score": 0,
+    "time_taken_s": 20.445358514785767
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "edge_case_007",
+    "question": "Find recipes with calories less than 0.",
+    "judge_score": 1,
+    "time_taken_s": 8.083499193191528
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "edge_case_008",
+    "question": "How do I cook nothing?",
+    "judge_score": 1,
+    "time_taken_s": 7.258167266845703
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "edge_case_009",
+    "question": "Give me the most complicated recipe you have.",
+    "judge_score": 1,
+    "time_taken_s": 13.875578880310059
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "edge_case_010",
+    "question": "What's a substitute for water?",
+    "judge_score": 0,
+    "time_taken_s": 25.644309997558594
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_015",
+    "question": "Find me a recipe with exactly 25g of protein",
+    "judge_score": 1,
+    "time_taken_s": 16.246745109558105
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_016",
+    "question": "Show me a recipe with more than 100g of carbohydrates.",
+    "judge_score": 1,
+    "time_taken_s": 16.270928382873535
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_017",
+    "question": "List non-vegan recipes.",
+    "judge_score": 1,
+    "time_taken_s": 15.646485090255737
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_018",
+    "question": "Top 2 high-calorie recipes.",
+    "judge_score": 1,
+    "time_taken_s": 14.86444616317749
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_019",
+    "question": "Find a low protein recipe.",
+    "judge_score": 1,
+    "time_taken_s": 16.688374757766724
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_020",
+    "question": "Find 2 recipes with protein > 40g and fat < 20g.",
+    "judge_score": 1,
+    "time_taken_s": 69.00574517250061
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_019",
+    "question": "How to make a classic margherita pizza?",
+    "judge_score": 1,
+    "time_taken_s": 14.696805953979492
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_020",
+    "question": "I want a recipe for a baked potato.",
+    "judge_score": 1,
+    "time_taken_s": 14.920990228652954
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_021",
+    "question": "Show me a meal that uses rice and beans.",
+    "judge_score": 1,
+    "time_taken_s": 24.90984559059143
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_022",
+    "question": "What's a good dessert recipe for a beginner?",
+    "judge_score": 1,
+    "time_taken_s": 15.255971908569336
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_023",
+    "question": "Instructions and nutritional information for French Onion Soup",
+    "judge_score": 1,
+    "time_taken_s": 15.387966394424438
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_024",
+    "question": "What is in a 'Margarita' drink recipe?",
+    "judge_score": 1,
+    "time_taken_s": 13.86252474784851
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_025",
+    "question": "A dish from the American South.",
+    "judge_score": 1,
+    "time_taken_s": 14.669113159179688
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_026",
+    "question": "Recipe for Tiramisu",
+    "judge_score": 1,
+    "time_taken_s": 14.841248035430908
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_011",
+    "question": "I have no yeast, what can I use for bread?",
+    "judge_score": 1,
+    "time_taken_s": 45.82999014854431
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_012",
+    "question": "Alternative to cream cheese for a frosting.",
+    "judge_score": 0,
+    "time_taken_s": 16.298559427261353
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_013",
+    "question": "Substitute for red wine in a stew.",
+    "judge_score": 0,
+    "time_taken_s": 17.613851070404053
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_014",
+    "question": "Can I replace ricotta cheese with something else?",
+    "judge_score": 1,
+    "time_taken_s": 18.469446897506714
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_015",
+    "question": "What if I don't have any lemon juice?",
+    "judge_score": 0,
+    "time_taken_s": 15.831997156143188
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_021",
+    "question": "List 4 recipes that are high in carbs.",
+    "judge_score": 1,
+    "time_taken_s": 13.563276052474976
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_022",
+    "question": "What are some high-protein, low-carb options?",
+    "judge_score": 1,
+    "time_taken_s": 25.302814245224
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_023",
+    "question": "Find 5 recipes with less than 15g of fat.",
+    "judge_score": 1,
+    "time_taken_s": 100.01026391983032
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_024",
+    "question": "Show me recipes that are not vegetarian.",
+    "judge_score": 1,
+    "time_taken_s": 17.925204277038574
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_025",
+    "question": "Top 3 highest calorie vegan meals.",
+    "judge_score": 1,
+    "time_taken_s": 14.889804363250732
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_027",
+    "question": "How to cook a perfect steak?",
+    "judge_score": 1,
+    "time_taken_s": 6.752159595489502
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_028",
+    "question": "Show me a recipe for roast chicken.",
+    "judge_score": 0,
+    "time_taken_s": 18.429428577423096
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_029",
+    "question": "Ideas for a light lunch.",
+    "judge_score": 1,
+    "time_taken_s": 14.037604331970215
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_030",
+    "question": "Find a recipe for making bread from scratch.",
+    "judge_score": 1,
+    "time_taken_s": 6.792551755905151
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_031",
+    "question": "Give me all details for a Shepherd's Pie recipe.",
+    "judge_score": 0,
+    "time_taken_s": 17.161741256713867
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_016",
+    "question": "What is a substitute for mayonnaise in a sandwich?",
+    "judge_score": 0,
+    "time_taken_s": 25.067506313323975
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_017",
+    "question": "Non-dairy replacement for heavy cream.",
+    "judge_score": 1,
+    "time_taken_s": 25.22446370124817
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_018",
+    "question": "I need a substitute for cornstarch as a thickener.",
+    "judge_score": 0,
+    "time_taken_s": 16.778446674346924
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_026",
+    "question": "Find a recipe with protein between 20 and 30 grams.",
+    "judge_score": 0,
+    "time_taken_s": 12.865040063858032
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_027",
+    "question": "List recipes where carbohydrates are more than 60g and calories are less than 700.",
+    "judge_score": 0,
+    "time_taken_s": 10.70658802986145
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_028",
+    "question": "Show me low-calorie vegetarian options.",
+    "judge_score": 0,
+    "time_taken_s": 10.719768285751343
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_032",
+    "question": "What can I cook for a romantic dinner?",
+    "judge_score": 0,
+    "time_taken_s": 10.766311883926392
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_033",
+    "question": "How do you make pancakes?",
+    "judge_score": 0,
+    "time_taken_s": 10.6987144947052
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "semantic_search_034",
+    "question": "A recipe that is from the Asian region.",
+    "judge_score": 0,
+    "time_taken_s": 10.74570083618164
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_019",
+    "question": "Vegetable oil substitute?",
+    "judge_score": 0,
+    "time_taken_s": 5.325292110443115
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "substitution_020",
+    "question": "What can I use instead of fish sauce to make a dish vegan?",
+    "judge_score": 0,
+    "time_taken_s": 10.686519622802734
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_029",
+    "question": "Find me the recipe with the absolute highest number of calories.",
+    "judge_score": 0,
+    "time_taken_s": 13.970072507858276
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "question_id": "kg_retrieval_030",
+    "question": "What are 5 low-fat, low-carb recipes?",
+    "judge_score": 0,
+    "time_taken_s": 10.750864744186401
+  }
+]

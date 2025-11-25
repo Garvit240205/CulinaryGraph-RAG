@@ -1,0 +1,472 @@
+[
+  {
+    "id": "kg_retrieval_001",
+    "query_type": "kg_retrieval",
+    "question": "What are the top 5 recipes with the highest protein content?"
+  },
+  {
+    "id": "kg_retrieval_002",
+    "query_type": "kg_retrieval",
+    "question": "List the top 10 recipes lowest in calories."
+  },
+  {
+    "id": "kg_retrieval_003",
+    "query_type": "kg_retrieval",
+    "question": "Show me the top 3 recipes with the most fat."
+  },
+  {
+    "id": "kg_retrieval_004",
+    "query_type": "kg_retrieval",
+    "question": "What are the 5 recipes with the least amount of carbohydrates?"
+  },
+  {
+    "id": "kg_retrieval_005",
+    "query_type": "kg_retrieval",
+    "question": "Find 5 vegetarian recipes with fewer than 400 calories."
+  },
+  {
+    "id": "kg_retrieval_006",
+    "query_type": "kg_retrieval",
+    "question": "List 3 vegan recipes that have more than 20g of protein."
+  },
+  {
+    "id": "kg_retrieval_007",
+    "query_type": "kg_retrieval",
+    "question": "Show me high-protein non-vegetarian recipes."
+  },
+  {
+    "id": "kg_retrieval_008",
+    "query_type": "kg_retrieval",
+    "question": "Find low-carb vegetarian recipes."
+  },
+  {
+    "id": "kg_retrieval_009",
+    "query_type": "kg_retrieval",
+    "question": "What are some high-fat vegan recipes?"
+  },
+  {
+    "id": "kg_retrieval_010",
+    "query_type": "kg_retrieval",
+    "question": "Find me a low-calorie recipe with more than 30g of protein."
+  },
+  {
+    "id": "kg_retrieval_011",
+    "query_type": "kg_retrieval",
+    "question": "List high-protein vegan recipes under 500 calories."
+  },
+  {
+    "id": "kg_retrieval_012",
+    "query_type": "kg_retrieval",
+    "question": "Show me the top 5 low-fat, high-carb vegetarian recipes."
+  },
+  {
+    "id": "kg_retrieval_013",
+    "query_type": "kg_retrieval",
+    "question": "What are the 3 lowest protein recipes?"
+  },
+  {
+    "id": "kg_retrieval_014",
+    "query_type": "kg_retrieval",
+    "question": "Find recipes with fat content greater than 50g."
+  },
+  {
+    "id": "semantic_search_001",
+    "query_type": "semantic_search",
+    "question": "What are the ingredients for 'Classic Cheesecake'?"
+  },
+  {
+    "id": "semantic_search_002",
+    "query_type": "semantic_search",
+    "question": "Give me the instructions for making 'Belgian Waffles'."
+  },
+  {
+    "id": "semantic_search_003",
+    "query_type": "semantic_search",
+    "question": "What is the nutritional information for 'Spaghetti Carbonara'?"
+  },
+  {
+    "id": "semantic_search_004",
+    "query_type": "semantic_search",
+    "question": "Tell me everything about the 'Chicken Tikka Masala' recipe."
+  },
+  {
+    "id": "semantic_search_005",
+    "query_type": "semantic_search",
+    "question": "I need a recipe for a healthy breakfast smoothie."
+  },
+  {
+    "id": "semantic_search_006",
+    "query_type": "semantic_search",
+    "question": "Show me a spicy Indian curry recipe."
+  },
+  {
+    "id": "semantic_search_007",
+    "query_type": "semantic_search",
+    "question": "Looking for a quick and easy pasta dish for a weeknight."
+  },
+  {
+    "id": "semantic_search_008",
+    "query_type": "semantic_search",
+    "question": "Find me a comforting soup recipe."
+  },
+  {
+    "id": "semantic_search_009",
+    "query_type": "semantic_search",
+    "question": "Any ideas for a summer salad?"
+  },
+  {
+    "id": "semantic_search_010",
+    "query_type": "semantic_search",
+    "question": "What's a good recipe that uses chicken breast?"
+  },
+  {
+    "id": "semantic_search_011",
+    "query_type": "semantic_search",
+    "question": "Italian pasta recipe from the Tuscany region."
+  },
+  {
+    "id": "semantic_search_012",
+    "query_type": "semantic_search",
+    "question": "How to make Pad Thai?"
+  },
+  {
+    "id": "semantic_search_013",
+    "query_type": "semantic_search",
+    "question": "I want to bake some chocolate chip cookies."
+  },
+  {
+    "id": "semantic_search_014",
+    "query_type": "semantic_search",
+    "question": "Recipe for guacamole."
+  },
+  {
+    "id": "semantic_search_015",
+    "query_type": "semantic_search",
+    "question": "How do you prepare salmon fillets?"
+  },
+  {
+    "id": "semantic_search_016",
+    "query_type": "semantic_search",
+    "question": "Show me the instructions and ingredients for 'Beef Wellington'."
+  },
+  {
+    "id": "semantic_search_017",
+    "query_type": "semantic_search",
+    "question": "Give me the nutritional info and ingredients for 'Caesar Salad'."
+  },
+  {
+    "id": "semantic_search_018",
+    "query_type": "semantic_search",
+    "question": "I need the instructions and nutritional info for a lasagna recipe."
+  },
+  {
+    "id": "substitution_001",
+    "query_type": "ingredient_substitution",
+    "question": "What can I use instead of paneer for a vegan dish?"
+  },
+  {
+    "id": "substitution_002",
+    "query_type": "ingredient_substitution",
+    "question": "Suggest a low-fat substitute for butter."
+  },
+  {
+    "id": "substitution_003",
+    "query_type": "ingredient_substitution",
+    "question": "What's a good replacement for eggs in baking?"
+  },
+  {
+    "id": "substitution_004",
+    "query_type": "ingredient_substitution",
+    "question": "I'm out of all-purpose flour, what can I use instead?"
+  },
+  {
+    "id": "substitution_005",
+    "query_type": "ingredient_substitution",
+    "question": "Vegan alternative for milk?"
+  },
+  {
+    "id": "substitution_006",
+    "query_type": "ingredient_substitution",
+    "question": "What can I substitute for soy sauce?"
+  },
+  {
+    "id": "substitution_007",
+    "query_type": "ingredient_substitution",
+    "question": "Replacement for beef broth in a vegetarian recipe?"
+  },
+  {
+    "id": "substitution_008",
+    "query_type": "ingredient_substitution",
+    "question": "Can I use something other than breadcrumbs for coating?"
+  },
+  {
+    "id": "substitution_009",
+    "query_type": "ingredient_substitution",
+    "question": "Healthy substitute for sugar."
+  },
+  {
+    "id": "substitution_010",
+    "query_type": "ingredient_substitution",
+    "question": "What can I use if I don't have buttermilk?"
+  },
+  {
+    "id": "edge_case_001",
+    "query_type": "semantic_search",
+    "question": "a recipe that is both low-fat and high-fat"
+  },
+  {
+    "id": "edge_case_002",
+    "query_type": "semantic_search",
+    "question": "what can i make with moon dust and unicorn tears?"
+  },
+  {
+    "id": "edge_case_003",
+    "query_type": "kg_retrieval",
+    "question": "Show me vegan recipes that contain chicken."
+  },
+  {
+    "id": "edge_case_004",
+    "query_type": "semantic_search",
+    "question": "instrctuions for cheezecake"
+  },
+  {
+    "id": "edge_case_005",
+    "query_type": "semantic_search",
+    "question": "something tasty"
+  },
+  {
+    "id": "edge_case_006",
+    "query_type": "semantic_search",
+    "question": "gibberish askjdfhaksjdfh"
+  },
+  {
+    "id": "edge_case_007",
+    "query_type": "kg_retrieval",
+    "question": "Find recipes with calories less than 0."
+  },
+  {
+    "id": "edge_case_008",
+    "query_type": "semantic_search",
+    "question": "How do I cook nothing?"
+  },
+  {
+    "id": "edge_case_009",
+    "query_type": "semantic_search",
+    "question": "Give me the most complicated recipe you have."
+  },
+  {
+    "id": "edge_case_010",
+    "query_type": "substitution_010",
+    "question": "What's a substitute for water?"
+  },
+  {
+    "id": "kg_retrieval_015",
+    "query_type": "kg_retrieval",
+    "question": "Find me a recipe with exactly 25g of protein"
+  },
+  {
+    "id": "kg_retrieval_016",
+    "query_type": "kg_retrieval",
+    "question": "Show me a recipe with more than 100g of carbohydrates."
+  },
+  {
+    "id": "kg_retrieval_017",
+    "query_type": "kg_retrieval",
+    "question": "List non-vegan recipes."
+  },
+  {
+    "id": "kg_retrieval_018",
+    "query_type": "kg_retrieval",
+    "question": "Top 2 high-calorie recipes."
+  },
+  {
+    "id": "kg_retrieval_019",
+    "query_type": "kg_retrieval",
+    "question": "Find a low protein recipe."
+  },
+  {
+    "id": "kg_retrieval_020",
+    "query_type": "kg_retrieval",
+    "question": "Find 2 recipes with protein > 40g and fat < 20g."
+  },
+  {
+    "id": "semantic_search_019",
+    "query_type": "semantic_search",
+    "question": "How to make a classic margherita pizza?"
+  },
+  {
+    "id": "semantic_search_020",
+    "query_type": "semantic_search",
+    "question": "I want a recipe for a baked potato."
+  },
+  {
+    "id": "semantic_search_021",
+    "query_type": "semantic_search",
+    "question": "Show me a meal that uses rice and beans."
+  },
+  {
+    "id": "semantic_search_022",
+    "query_type": "semantic_search",
+    "question": "What's a good dessert recipe for a beginner?"
+  },
+  {
+    "id": "semantic_search_023",
+    "query_type": "semantic_search",
+    "question": "Instructions and nutritional information for French Onion Soup"
+  },
+  {
+    "id": "semantic_search_024",
+    "query_type": "semantic_search",
+    "question": "What is in a 'Margarita' drink recipe?"
+  },
+  {
+    "id": "semantic_search_025",
+    "query_type": "semantic_search",
+    "question": "A dish from the American South."
+  },
+  {
+    "id": "semantic_search_026",
+    "query_type": "semantic_search",
+    "question": "Recipe for Tiramisu"
+  },
+  {
+    "id": "substitution_011",
+    "query_type": "ingredient_substitution",
+    "question": "I have no yeast, what can I use for bread?"
+  },
+  {
+    "id": "substitution_012",
+    "query_type": "ingredient_substitution",
+    "question": "Alternative to cream cheese for a frosting."
+  },
+  {
+    "id": "substitution_013",
+    "query_type": "ingredient_substitution",
+    "question": "Substitute for red wine in a stew."
+  },
+  {
+    "id": "substitution_014",
+    "query_type": "ingredient_substitution",
+    "question": "Can I replace ricotta cheese with something else?"
+  },
+  {
+    "id": "substitution_015",
+    "query_type": "ingredient_substitution",
+    "question": "What if I don't have any lemon juice?"
+  },
+  {
+    "id": "kg_retrieval_021",
+    "query_type": "kg_retrieval",
+    "question": "List 4 recipes that are high in carbs."
+  },
+  {
+    "id": "kg_retrieval_022",
+    "query_type": "kg_retrieval",
+    "question": "What are some high-protein, low-carb options?"
+  },
+  {
+    "id": "kg_retrieval_023",
+    "query_type": "kg_retrieval",
+    "question": "Find 5 recipes with less than 15g of fat."
+  },
+  {
+    "id": "kg_retrieval_024",
+    "query_type": "kg_retrieval",
+    "question": "Show me recipes that are not vegetarian."
+  },
+  {
+    "id": "kg_retrieval_025",
+    "query_type": "kg_retrieval",
+    "question": "Top 3 highest calorie vegan meals."
+  },
+  {
+    "id": "semantic_search_027",
+    "query_type": "semantic_search",
+    "question": "How to cook a perfect steak?"
+  },
+  {
+    "id": "semantic_search_028",
+    "query_type": "semantic_search",
+    "question": "Show me a recipe for roast chicken."
+  },
+  {
+    "id": "semantic_search_029",
+    "query_type": "semantic_search",
+    "question": "Ideas for a light lunch."
+  },
+  {
+    "id": "semantic_search_030",
+    "query_type": "semantic_search",
+    "question": "Find a recipe for making bread from scratch."
+  },
+  {
+    "id": "semantic_search_031",
+    "query_type": "semantic_search",
+    "question": "Give me all details for a Shepherd's Pie recipe."
+  },
+  {
+    "id": "substitution_016",
+    "query_type": "ingredient_substitution",
+    "question": "What is a substitute for mayonnaise in a sandwich?"
+  },
+  {
+    "id": "substitution_017",
+    "query_type": "ingredient_substitution",
+    "question": "Non-dairy replacement for heavy cream."
+  },
+  {
+    "id": "substitution_018",
+    "query_type": "ingredient_substitution",
+    "question": "I need a substitute for cornstarch as a thickener."
+  },
+  {
+    "id": "kg_retrieval_026",
+    "query_type": "kg_retrieval",
+    "question": "Find a recipe with protein between 20 and 30 grams."
+  },
+  {
+    "id": "kg_retrieval_027",
+    "query_type": "kg_retrieval",
+    "question": "List recipes where carbohydrates are more than 60g and calories are less than 700."
+  },
+  {
+    "id": "kg_retrieval_028",
+    "query_type": "kg_retrieval",
+    "question": "Show me low-calorie vegetarian options."
+  },
+  {
+    "id": "semantic_search_032",
+    "query_type": "semantic_search",
+    "question": "What can I cook for a romantic dinner?"
+  },
+  {
+    "id": "semantic_search_033",
+    "query_type": "semantic_search",
+    "question": "How do you make pancakes?"
+  },
+  {
+    "id": "semantic_search_034",
+    "query_type": "semantic_search",
+    "question": "A recipe that is from the Asian region."
+  },
+  {
+    "id": "substitution_019",
+    "query_type": "ingredient_substitution",
+    "question": "Vegetable oil substitute?"
+  },
+  {
+    "id": "substitution_020",
+    "query_type": "ingredient_substitution",
+    "question": "What can I use instead of fish sauce to make a dish vegan?"
+  },
+  {
+    "id": "kg_retrieval_029",
+    "query_type": "kg_retrieval",
+    "question": "Find me the recipe with the absolute highest number of calories."
+  },
+  {
+    "id": "kg_retrieval_030",
+    "query_type": "kg_retrieval",
+    "question": "What are 5 low-fat, low-carb recipes?"
+  }
+]

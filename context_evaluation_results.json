@@ -1,0 +1,83 @@
+[
+  {
+    "id": "eval_001",
+    "question": "What are the top 3 recipes with the most protein?",
+    "retrieved_context": "The user asked for a ranked list. The following recipes are the best matches:\n- Title: Mediterranean Seafood Medley, Calories: 641, Protein: 3074.1g, Fat: 299.0g, Carbs: 478.9g\n- Title: Quick and Easy Fish Tacos, Calories: 385, Protein: 2773.8g, Fat: 767.9g, Carbs: 29.7g\n- Title: Bahamian Chicken Souse, Calories: 1226, Protein: 1914.3g, Fat: 1405.3g, Carbs: 73.9g",
+    "relevance_score": 1,
+    "relevance_reasoning": "The context provides a ranked list of three recipes with their protein content, directly answering the question about the top 3 recipes with the most protein.",
+    "completeness_score": 0,
+    "completeness_reasoning": "The provided protein values are unrealistically high (grams of protein exceeding total calories).  The context is likely erroneous and doesn't provide accurate or believable protein amounts for these recipes.  To be complete, it needs corrected protein values."
+  },
+  {
+    "id": "eval_002",
+    "question": "Find 5 vegetarian recipes with fewer than 500 calories.",
+    "retrieved_context": "The user asked for a ranked list. The following recipes are the best matches:\n- Title: Egyptian Lentil Soup, Calories: 196, Protein: 49.6g, Fat: 5.7g, Carbs: 146.8g\n- Title: Magpie's Easy Falafel Cakes, Calories: 409, Protein: 67.9g, Fat: 62.5g, Carbs: 225.1g\n- Title: Dukkah, Calories: 45, Protein: 26.2g, Fat: 73.2g, Carbs: 83.1g\n- Title: Fava Bean Breakfast Spread, Calories: 101, Protein: 63.0g, Fat: 24.9g, Carbs: 158.3g\n- Title: Egyptian Wheat Porridge (Belila), Calories: 133, Protein: 1.9g, Fat: 56.5g, Carbs: 2.9g",
+    "relevance_score": 1,
+    "relevance_reasoning": "The context provides a list of five vegetarian recipes with their calorie counts.  All listed calorie counts are below 500, directly addressing the question's criteria.",
+    "completeness_score": 1,
+    "completeness_reasoning": "The context provides five vegetarian recipes with their calorie counts, all of which are under 500 calories.  It fulfills the user's request for five recipes with fewer than 500 calories."
+  },
+  {
+    "id": "eval_003",
+    "question": "What can I use as a substitute for paneer in a vegan recipe?",
+    "retrieved_context": "The user wants substitutes for 'paneer' with constraints: ['vegan'].\nHere are the matches:\n- Substitute: pancetta, Category: Meat\n- Substitute: panna cottas, Category: \n- Substitute: panquehue cheese, Category: Dairy\n- Substitute: pancetta bacon, Category: Meat\n- Substitute: pancake, Category: Dish\n- Substitute: panettone, Category: Bakery\n- Substitute: panang curry paste, Category: \n- Substitute: pancake mix, Category: Dish\n- Substitute: panang red curry paste, Category: \n- Substitute: pancetta salt pork, Category: Meat",
+    "relevance_score": 0,
+    "relevance_reasoning": "The retrieved context offers several substitutes for 'paneer', but none are vegan.  The question explicitly asks for vegan substitutes, making this context unhelpful and irrelevant.",
+    "completeness_score": 0,
+    "completeness_reasoning": "The retrieved context provides a list of substitutes for 'paneer', but none of them are vegan.  The question explicitly asks for vegan substitutes.  Therefore, the crucial information (vegan paneer substitutes) is missing."
+  },
+  {
+    "id": "eval_004",
+    "question": "Suggest a low-fat substitute for butter.",
+    "retrieved_context": "The user wants substitutes for 'butter' with constraints: ['low-fat'].\nHere are the matches:\n- Substitute: whipping cream, Category: Dairy\n- Substitute: nonfat cream, Category: Dairy\n- Substitute: table cream, Category: Dairy\n- Substitute: texas toast, Category: Bakery\n- Substitute: jerk seasoning, Category: Spice\n- Substitute: heavy whipping cream, Category: Dairy\n- Substitute: pudding, Category: Dish\n- Substitute: mortadella, Category: Dairy\n- Substitute: bacon grease, Category: Meat\n- Substitute: cream cheese frosting, Category: Dairy",
+    "relevance_score": 1,
+    "relevance_reasoning": "The context provides a list of low-fat substitutes for butter, directly addressing the question's request.",
+    "completeness_score": 0,
+    "completeness_reasoning": "The retrieved context provides a list of potential low-fat butter substitutes, but it lacks crucial information.  It doesn't offer any details about the fat content of the suggested substitutes, which is essential for judging whether they meet the 'low-fat' criterion.  Additionally, it includes some clearly unsuitable options (like texas toast, jerk seasoning, bacon grease) and a classification error (mortadella as dairy).  A complete answer would need to provide the fat content of each suitable substitute and ensure accuracy in categorization."
+  },
+  {
+    "id": "eval_005",
+    "question": "What are the ingredients for 'Cheesecake'?",
+    "retrieved_context": "Here is the requested information for the recipe 'Italian Ricotta Cheesecake':\n\nIngredients:\n- 9 eggs\n- 3 pounds ricotta cheese\n- 1 teaspoon vanilla extract\n- 1 teaspoon ground cinnamon\n- 1 cup white sugar\n- 1 teaspoon grated orange zest\n- 1 jigger whiskey , optional\n\nInstructions:\n1. preheat oven to 350 degrees f\n2. coat two 9 inch pie pans with vegetable oil cooking spray\n3. beat eggs in a large bowl\n4. mix in the ricotta cheese , vanilla , cinnamon , sugar , zest , and whiskey\n5. pour into prepared pans\n6. bake in preheated oven for 1 hour to 1 hour 15 minutes , until firm\n7. let cool , then refrigerate until cold",
+    "relevance_score": 1,
+    "relevance_reasoning": "The context provides a list of ingredients for an 'Italian Ricotta Cheesecake', directly answering the question about cheesecake ingredients.",
+    "completeness_score": 0,
+    "completeness_reasoning": "The context only provides the ingredients and instructions for one specific type of cheesecake, 'Italian Ricotta Cheesecake'.  The question asked for the ingredients for 'Cheesecake' in general, implying a broader range of recipes.  The context is therefore incomplete as it does not cover other cheesecake variations."
+  },
+  {
+    "id": "eval_006",
+    "question": "Give me the instructions for 'Belgian Waffles'.",
+    "retrieved_context": "Here is the requested information for the recipe 'Belgian Waffles':\n\nIngredients:\n- 1 ( .25 ounce ) package active dry yeast\n- 1/4 cup warm milk\n- 3 egg yolks\n- 3/4 cup butter , melted and cooled to lukewarm\n- 1/2 cup white sugar\n- 1 1/2 teaspoons salt\n- 2 teaspoons vanilla extract\n- 4 cups all-purpose flour\n- 3 egg whites\n\nInstructions:\n1. in a small bowl , dissolve yeast in 1/4 cup warm milk\n2. let stand until creamy , about 10 minutes\n3. in a large bowl , whisk together the egg yolks , 1/4 cup of the warm milk and the melted butter\n4. stir in the yeast mixture , sugar , salt and vanilla\n5. stir in the remaining 2 1/2 cups milk alternately with the flour , ending with the flour\n6. beat the egg whites until they form soft peaks ; fold into the batter\n7. cover the bowl tightly with plastic wrap\n8. let rise in a warm place until doubled in volume , about 1 hour\n9. preheat the waffle iron\n10. brush with oil and spoon about 1/2 cup onto center of iron\n11. close the lid and bake until it stops steaming and the waffle is golden brown\n12. serve immediately or keep warm in 200 degree oven",
+    "relevance_score": 1,
+    "relevance_reasoning": "The retrieved context provides a complete recipe for Belgian Waffles, including a list of ingredients and step-by-step instructions.  This directly answers the question.",
+    "completeness_score": 1,
+    "completeness_reasoning": "The retrieved context provides a complete recipe for Belgian Waffles, including all necessary ingredients and step-by-step instructions.  There is no missing information to fulfill the user's request."
+  },
+  {
+    "id": "eval_007",
+    "question": "What is the nutritional info for 'Spaghetti Carbonara'?",
+    "retrieved_context": "Here is the requested information for the recipe 'Spaghetti alla Carbonara: the Traditional Italian Recipe':\n\nNutritional Information:\nDiet Category: Non-Vegetarian\nCalories: 764.00\nProtein: 108.60g\nFat: 25.53g\nCarbohydrates: 1.08g\n\nIngredients:\n- 2 teaspoons olive oil\n- 1 pound guanciale ( cured pork cheek ) , diced\n- 1 package spaghetti\n- 3 eggs\n- 10 tablespoons grated pecorino Romano cheese , divided\n- salt to taste\n- ground black pepper to taste\n\nInstructions:\n1. heat olive oil in a large skillet over medium heat ; add guanciale\n2. cook , turning occasionally , until evenly browned and crispy , 5 to 10 minutes\n3. remove from heat and drain on paper towels\n4. bring a large pot of salted water to a boil\n5. cook spaghetti in the boiling water , stirring occasionally until tender yet firm to the bite , about 9 minutes\n6. drain and return to the pot\n7. let cool , stirring occasionally , about 5 minutes\n8. whisk eggs , 5 tablespoons pecorino romano cheese , and some black pepper in a bowl until smooth and creamy\n9. pour egg mixture over pasta , stirring quickly , until creamy and slightly cooled\n10. stir in guanciale\n11. top with remaining 5 tablespoons pecorino romano cheese and more ground black pepper",
+    "relevance_score": 1,
+    "relevance_reasoning": "The context provides the nutritional information for a Spaghetti Carbonara recipe, directly answering the question.",
+    "completeness_score": 1,
+    "completeness_reasoning": "The retrieved context provides the nutritional information (calories, protein, fat, carbohydrates) for a Spaghetti Carbonara recipe, fulfilling the user's request."
+  },
+  {
+    "id": "eval_008",
+    "question": "Show me high-protein vegan recipes.",
+    "retrieved_context": "The user asked for a ranked list. The following recipes are the best matches:\n- Title: Egyptian Lentil Soup, Calories: 196, Protein: 49.6g, Fat: 5.7g, Carbs: 146.8g\n- Title: Dukkah, Calories: 45, Protein: 26.2g, Fat: 73.2g, Carbs: 83.1g\n- Title: Fava Bean Breakfast Spread, Calories: 101, Protein: 63.0g, Fat: 24.9g, Carbs: 158.3g\n- Title: Fava Beans in Tahini Sauce, Calories: 242, Protein: 75.2g, Fat: 55.5g, Carbs: 167.6g\n- Title: Ta'ameya (Egyptian Falafel), Calories: 234, Protein: 133.3g, Fat: 128.5g, Carbs: 288.1g\n- Title: Egyptian Koshary, Calories: 359, Protein: 55.4g, Fat: 21.0g, Carbs: 456.6g\n- Title: Congo Tofu, Calories: 461, Protein: 129.3g, Fat: 146.4g, Carbs: 221.9g\n- Title: Moroccan Lentil Soup, Calories: 329, Protein: 114.9g, Fat: 37.5g, Carbs: 362.4g\n- Title: Moroccan Spiced Sea Bass Ceviche, Calories: 250, Protein: 186.3g, Fat: 35.0g, Carbs: 36.4g\n- Title: Slow Cooker Root Vegetable Tagine, Calories: 131, Protein: 52.5g, Fat: 14.4g, Carbs: 560.1g",
+    "relevance_score": 1,
+    "relevance_reasoning": "The context provides a list of vegan recipes with their protein content.  This directly answers the question's request for high-protein vegan recipes.",
+    "completeness_score": 0,
+    "completeness_reasoning": "The context provides a list of high-protein vegan recipes with their nutritional information.  However, it is missing the crucial element: the recipes themselves. The user requested recipes, not just their nutritional data.  The actual recipes (ingredients and instructions) are needed to fulfill the request."
+  },
+  {
+    "id": "eval_009",
+    "question": "Give me the instructions, ingredient info and nutritional info for a recipe having highest calorie content.",
+    "retrieved_context": "The user asked for a ranked list. The following recipes are the best matches:\n- Title: Boeuf en Croute, Calories: 3274, Protein: 198.1g, Fat: 22.8g, Carbs: 24.1g",
+    "relevance_score": 1,
+    "relevance_reasoning": "The context provides the title, calorie count, and macronutrient information for a recipe, directly addressing the question's request for a high-calorie recipe and its nutritional details.  While it lacks the full ingredient list, the provided information is pertinent to answering the question.",
+    "completeness_score": 0,
+    "completeness_reasoning": "Failed to get a valid JSON response. Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-1.5-flash'}, 'quotaValue': '50'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '29s'}]}}"
+  }
+]
